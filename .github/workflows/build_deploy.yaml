@@ -11,6 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Simulating failure
+        run: exit 1
+
       - name: Build
         run: echo "simulated build success"
 
